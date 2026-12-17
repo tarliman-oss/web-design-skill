@@ -1,0 +1,11 @@
+{
+  "name": "webdesign-skills",
+  "owner": { "name": "tarliman-oss" },
+  "plugins": [
+    {
+      "name": "webdesign",
+      "source": "./",
+      "description": "Three web design skills: webdesignemil, webdesignimpeccable and webdesigntaste."
+    }
+  ]
+}

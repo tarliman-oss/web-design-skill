@@ -8,10 +8,20 @@ Three web design skills for Claude Code, renamed:
 | `/webdesignimpeccable` | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Apache 2.0, see `skills/webdesignimpeccable/` |
 | `/webdesigntaste` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | MIT, see `skills/webdesigntaste/LICENSE` |
 
-## Install
+## Install as a plugin (Claude Code)
+
+```
+/plugin marketplace add tarliman-oss/webdesign-skills
+/plugin install webdesign@webdesign-skills
+```
+
+Plugin skills are namespaced: `/webdesign:webdesignemil`, `/webdesign:webdesignimpeccable`, `/webdesign:webdesigntaste`.
+Claude also picks them up on its own when a request matches.
+
+## Install without the plugin
 
 ```sh
 ./install.sh
 ```
 
-This copies the three folders into `~/.claude/skills/`.
+This copies the three folders into `~/.claude/skills/`, so the commands are `/webdesignemil`, `/webdesignimpeccable` and `/webdesigntaste`.
