@@ -4,9 +4,15 @@ Three web design skills for Claude Code, renamed:
 
 | Command | Source | License |
 |---|---|---|
-| `/webdesignemil` | [emilkowalski/skills](https://github.com/emilkowalski/skills) (22 skills bundled into one) | see `skills/webdesignemil/LICENSE` |
-| `/webdesignimpeccable` | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Apache 2.0, see `skills/webdesignimpeccable/` |
-| `/webdesigntaste` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | MIT, see `skills/webdesigntaste/LICENSE` |
+| `/webdesignemil` | [emilkowalski/skills](https://github.com/emilkowalski/skills) (22 skills bundled into one) | see `.claude/skills/webdesignemil/LICENSE` |
+| `/webdesignimpeccable` | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Apache 2.0, see `.claude/skills/webdesignimpeccable/` |
+| `/webdesigntaste` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | MIT, see `.claude/skills/webdesigntaste/LICENSE` |
+
+## Use in a Claude Code cloud thread (claude.ai/code)
+
+Add this repo to the thread: pick it when you start the thread, or ask Claude
+"add the tarliman-oss/web-design-skill repo". Its skills then load as
+`/webdesignemil`, `/webdesignimpeccable` and `/webdesigntaste`.
 
 ## Install as a plugin (Claude Code)
 

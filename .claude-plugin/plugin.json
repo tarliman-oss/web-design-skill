@@ -1,5 +1,6 @@
 {
   "name": "webdesign",
-  "version": "1.0.0",
-  "description": "Three web design skills in one plugin: webdesignemil (Emil Kowalski's design and animation skills), webdesignimpeccable (impeccable) and webdesigntaste (taste-skill)."
+  "version": "1.1.0",
+  "description": "Three web design skills in one plugin: webdesignemil (Emil Kowalski's design and animation skills), webdesignimpeccable (impeccable) and webdesigntaste (taste-skill).",
+  "skills": "./.claude/skills/"
 }
