@@ -1,4 +1,4 @@
-# webdesign-skills
+# web-design-skill
 
 Three web design skills for Claude Code, renamed:
 
@@ -11,8 +11,8 @@ Three web design skills for Claude Code, renamed:
 ## Install as a plugin (Claude Code)
 
 ```
-/plugin marketplace add tarliman-oss/webdesign-skills
-/plugin install webdesign@webdesign-skills
+/plugin marketplace add tarliman-oss/web-design-skill
+/plugin install webdesign@web-design-skill
 ```
 
 Plugin skills are namespaced: `/webdesign:webdesignemil`, `/webdesign:webdesignimpeccable`, `/webdesign:webdesigntaste`.
